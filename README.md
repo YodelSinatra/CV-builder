@@ -2,7 +2,7 @@
 
 Generatore di curriculum vitae in un unico file HTML: compili i campi, vedi l'anteprima su un foglio A4 e stampi o salvi in PDF. Nessun server, nessuna installazione, nessuna dipendenza.
 
-![Anteprima di CV Builder](docs/screenshot.png)
+![Anteprima di CV Builder](screenshot.png)
 
 ## Funzionalità
 
