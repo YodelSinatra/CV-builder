@@ -1,0 +1,171 @@
+{
+  "version": 2,
+  "form": {
+    "nome": "Mario",
+    "cognome": "Rossi",
+    "titolo_prof": "Sviluppatore Web Full Stack",
+    "email": "mario.rossi@example.com",
+    "telefono": "+39 333 1234567",
+    "citta": "Milano",
+    "provincia": "MI",
+    "data_nascita": "1990-05-14",
+    "nazionalita": "Italiana",
+    "indirizzo": "",
+    "profilo_testo": "Sviluppatore con 6 anni di esperienza in applicazioni web, dalla progettazione dell'interfaccia al rilascio. Cerco un contesto strutturato in cui far crescere prodotti utili e ben mantenuti.",
+    "patente": "B",
+    "automunito": "Sì",
+    "disponibilita": "Con preavviso di 30 giorni",
+    "trasferte": "",
+    "note_aggiuntive": "",
+    "gdpr": "Autorizzo il trattamento dei dati personali contenuti nel presente curriculum vitae, nel rispetto del D.Lgs. 196/2003 (art. 111-bis), come modificato dal D.Lgs. 101/2018, e del Regolamento UE 2016/679 (GDPR), per finalità di ricerca e selezione del personale.",
+    "gdpr_preset": "agg",
+    "color_accent": "#2563c8",
+    "layout_sel": "two-col",
+    "gdpr_show": true,
+    "autofit": true
+  },
+  "state": {
+    "photo": null,
+    "esperienze": [
+      {
+        "id": 1797145941674,
+        "data": {
+          "ruolo": "Sviluppatore Full Stack",
+          "azienda": "Acme Srl",
+          "luogo": "Milano",
+          "da": "Gen 2021",
+          "a": "Presente",
+          "desc": "Sviluppo di applicazioni web con JavaScript e Node.js.\nIntegrazione di API REST e miglioramento delle prestazioni del front-end."
+        }
+      },
+      {
+        "id": 1797145941677,
+        "data": {
+          "ruolo": "Sviluppatore Frontend",
+          "azienda": "Beta Software",
+          "luogo": "Torino",
+          "da": "Set 2018",
+          "a": "Dic 2020",
+          "desc": "Realizzazione di interfacce responsive e componenti riutilizzabili."
+        }
+      }
+    ],
+    "formazione": [
+      {
+        "id": 1797145941679,
+        "data": {
+          "titolo": "Laurea in Informatica",
+          "istituto": "Università di Esempio",
+          "luogo": "Milano",
+          "da": "2009",
+          "a": "2013",
+          "voto": "105/110",
+          "materie": "Algoritmi, Basi di dati, Reti",
+          "desc": ""
+        }
+      }
+    ],
+    "corsi": [
+      {
+        "id": 1797145941681,
+        "data": {
+          "nome": "Corso avanzato di JavaScript",
+          "ente": "Accademia di Esempio",
+          "anno": "2022",
+          "numero": ""
+        }
+      }
+    ],
+    "competenze": [
+      {
+        "id": 1797145941682,
+        "nome": "JavaScript",
+        "livello": 5
+      },
+      {
+        "id": 1797145941683,
+        "nome": "HTML e CSS",
+        "livello": 5
+      },
+      {
+        "id": 1797145941684,
+        "nome": "Python",
+        "livello": 4
+      },
+      {
+        "id": 1797145941686,
+        "nome": "SQL",
+        "livello": 3
+      }
+    ],
+    "lingue": [
+      {
+        "id": 1797145941687,
+        "nome": "Italiano",
+        "livello": "Madrelingua"
+      },
+      {
+        "id": 1797145941689,
+        "nome": "Inglese",
+        "livello": "B2"
+      },
+      {
+        "id": 1797145941690,
+        "nome": "Spagnolo",
+        "livello": "A2"
+      }
+    ],
+    "softskills": [
+      {
+        "id": 1797145941691,
+        "nome": "Lavoro di squadra"
+      },
+      {
+        "id": 1797145941692,
+        "nome": "Problem solving"
+      }
+    ],
+    "interessi": [
+      {
+        "id": 1797145941694,
+        "nome": "Fotografia"
+      },
+      {
+        "id": 1797145941695,
+        "nome": "Escursionismo"
+      }
+    ],
+    "referenze": [],
+    "pubblicazioni": [],
+    "links": [
+      {
+        "id": 1797145941637,
+        "label": "GitHub",
+        "url": "mariorossi"
+      },
+      {
+        "id": 1797145941664,
+        "label": "LinkedIn",
+        "url": "mario-rossi"
+      },
+      {
+        "id": 1797145941670,
+        "label": "Portfolio",
+        "url": "www.mariorossi.example.com"
+      }
+    ],
+    "visibility": {
+      "profilo": true,
+      "esperienze": true,
+      "formazione": true,
+      "corsi": true,
+      "competenze": true,
+      "lingue": true,
+      "softskills": true,
+      "interessi": true,
+      "referenze": true,
+      "pubblicazioni": true,
+      "altro": true
+    }
+  }
+}
